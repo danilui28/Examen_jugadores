@@ -1,0 +1,59 @@
+.header{
+
+    width:100%;
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    color:white;
+
+    background:
+    linear-gradient(
+    rgba(0,151,57,.85),
+    rgba(23,63,122,.85)
+    );
+
+}
+
+
+.header h1{
+
+    font-size:clamp(2rem,8vw,4rem);
+
+    margin-bottom:20px;
+
+}
+
+
+.header p{
+
+    width:100%;
+
+    max-width:700px;
+
+    margin:auto;
+
+    font-size:1.1rem;
+
+    line-height:1.7;
+
+}
+
+.header h1::after{
+
+content:"";
+
+display:block;
+
+width:150px;
+
+height:6px;
+
+margin:20px auto;
+
+background:#FFD100;
+
+border-radius:50px;
+
+}

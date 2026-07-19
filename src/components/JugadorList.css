@@ -1,0 +1,58 @@
+.contenedor-jugadores{
+
+width:92%;
+
+margin:50px auto;
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(310px,1fr));
+
+gap:35px;
+
+}
+
+.estado{
+
+width:80%;
+
+margin:50px auto;
+
+padding:40px;
+
+background:white;
+
+border-left:8px solid #FFD100;
+
+border-radius:15px;
+
+text-align:center;
+
+font-size:1.3rem;
+
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.carga{
+
+    background:#FFF9C4;
+
+    color:#12355B;
+}
+
+.error{
+
+    background:#FFEBEE;
+
+    color:#B71C1C;
+}
+
+.vacio{
+
+    background:#E8F5E9;
+
+    color:#12355B;
+}
